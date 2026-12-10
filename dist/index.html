@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f1f5fa">
+<meta name="description" content="Enquetes e participação da comunidade de Barra do Mendes.">
+<title>Barra do Mendes Online</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a href="#principal" class="skip">Pular para o conteúdo</a>
+<div class="wrap">
+<header id="inicio" class="surface bar">
+<a class="brand" href="#inicio"><span class="logo" aria-hidden="true"><i></i></span><span>Barra do Mendes <b>Online</b></span></a>
+<nav aria-label="Menu principal"><a href="#noticias">Próximas enquetes</a><a href="#enquetes">Enquetes</a><button class="action" data-open="access">Entrar</button></nav>
+</header>
+<main id="principal">
+<p id="demo-greeting" role="status"></p>
+<section class="intro">
+<div><h1>O que acontece em<br> Barra do Mendes</h1><p>Enquetes sobre a cidade, com espaço para a comunidade participar.</p></div>
+<section class="surface ai" aria-labelledby="ai-title">
+<div class="ai-heading"><h2 id="ai-title"><span aria-hidden="true">✦</span> Barra IA</h2><small>Demonstração</small></div>
+<form id="assistant-form"><label class="sr" for="question">Sua pergunta ao Barra IA</label><input id="question" required maxlength="180" placeholder="Pergunte sobre notícias, Câmara ou enquetes…"><button class="action" aria-label="Enviar pergunta">➤</button></form>
+<div id="answer" role="status"></div>
+</section>
+</section>
+<section id="enquetes">
+<h2 class="section-title"><span class="symbol" aria-hidden="true">▮▥</span> Enquetes do site</h2>
+<p class="note">Entre com sua conta para votar.</p>
+<div class="polls" id="polls"></div>
+</section>
+<section id="noticias" class="surface news">
+<div class="news-head"><h2 class="section-title"><span class="symbol" aria-hidden="true">▤</span> Enquetes de Barra do Mendes</h2><button class="action" data-open="tip">Envie uma pauta</button></div>
+<p class="subhead"><span>Próximas enquetes</span></p>
+<p class="note">O portal começou com enquetes sobre a gestão do prefeito Dr. Néu e o mandato do vereador Matheus Fideles. A ideia é ouvir os moradores sobre a atuação de cada vereador, um por vez.</p>
+<div id="stories" class="stories"></div>
+</section>
+<section id="sobre">
+<h2 class="section-title"><span class="symbol" aria-hidden="true">ⓘ</span> Sobre o site</h2>
+<div class="surface profile"><div class="profile-photo"><img src="sandro-sodre.webp" alt="Retrato de Sandro Júnior" width="1250" height="1237" loading="lazy"></div><div><h3><a class="creator-name" href="/criador">Sandro Júnior</a></h3><a class="action creator-link" href="/criador">Conheça o criador</a><p>Criei este portal independente para acompanhar as notícias da Prefeitura, da Câmara e dos bairros. Também quero abrir espaço para a participação dos moradores.</p></div></div>
+</section>
+</main>
+<footer class="surface bar">
+<a class="brand" href="#inicio"><span class="logo" aria-hidden="true"><i></i></span><span>Barra do Mendes <b>Online</b></span></a>
+<nav aria-label="Rodapé"><a href="#noticias">Próximas enquetes</a><a href="#enquetes">Enquetes</a><a href="#sobre">Sobre</a><a href="/termos/">Termos de uso</a><a href="/privacidade/">Privacidade</a><button data-open="tip">Contato</button><button data-open="instagram">Instagram</button></nav>
+</footer>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"><form method="dialog" class="close"><button autofocus>Fechar</button></form><h2 id="dialog-title"></h2><div id="dialog-body"></div></dialog>
+</body>
+</html>

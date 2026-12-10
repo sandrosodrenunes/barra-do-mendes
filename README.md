@@ -1,73 +1,17 @@
-# Welcome to your Lovable project
+# Barra do Mendes Online · Enquetes
 
-## Project info
+Código do [site de enquetes](https://www.barradomendes.com/) restaurado a partir da versão 34 do ChatGPT Sites.
 
-**URL**: https://lovable.dev/projects/009991cf-4703-4fd3-af1c-6b5c49320c17
+## Rodar localmente
 
-## How can I edit this code?
+Na raiz do repositório, execute `python3 -m http.server 8000 --directory dist` e acesse http://localhost:8000.
 
-There are several ways of editing your application.
+## Estrutura
 
-**Use Lovable**
+- `dist/index.html` e `dist/style.css` definem a página inicial.
+- `dist/content.js` contém o conteúdo apresentado na home.
+- `dist/app.js`, `dist/access.js` e `dist/session.js` cuidam da interface, do acesso e da sessão.
+- `dist/supabase.js` integra as enquetes e o acesso ao Supabase. Para usar outro projeto, configure a URL e a chave publicável do seu projeto. A versão restaurada aponta para o backend da versão publicada.
+- `supabase/migrations/` contém o esquema e as políticas das enquetes para preparar uma instância nova em ordem cronológica.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/009991cf-4703-4fd3-af1c-6b5c49320c17) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/009991cf-4703-4fd3-af1c-6b5c49320c17) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+O domínio continua hospedado no ChatGPT Sites. Alterações nesta branch do GitHub não publicam automaticamente no domínio.
